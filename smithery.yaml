@@ -1,0 +1,60 @@
+name: loremipsum
+description: Lorem Ipsum Generator MCP Server - Generate lorem ipsum text with customizable parameters
+author: AgentPay Labs
+version: 1.0.0
+category: text
+repository: https://github.com/Rumblingb/loremipsum
+keywords:
+  - lorem
+  - ipsum
+  - text
+  - generator
+  - lorem ipsum
+  - placeholder text
+  - mcp
+  - model context protocol
+pricing:
+  free: 50 calls/month
+  pro: $5/month (unlimited)
+  pro_key: PROL_AGENTPAY_DEMO
+tools:
+  - name: generate_lorem_ipsum
+    description: Generate lorem ipsum text with customizable paragraphs, sentences, and words
+    inputSchema:
+      type: object
+      properties:
+        paragraphs:
+          type: integer
+          description: Number of paragraphs to generate
+          default: 1
+          minimum: 1
+          maximum: 10
+        sentences_per_paragraph:
+          type: integer
+          description: Number of sentences per paragraph
+          default: 5
+          minimum: 1
+          maximum: 20
+        words_per_sentence:
+          type: integer
+          description: Number of words per sentence
+          default: 10
+          minimum: 1
+          maximum: 30
+      additionalProperties: false
+    outputSchema:
+      type: object
+      properties:
+        content:
+          type: array
+          items:
+            type: object
+            properties:
+              type:
+                type: string
+                enum: [text]
+              text:
+                type: string
+            required: [type, text]
+          minItems: 1
+      required: [content]

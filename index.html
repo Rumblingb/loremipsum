@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lorem Ipsum Generator - AgentPay Labs</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        body {
+            font-family: 'Courier New', Courier, monospace;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #00ff9d;
+            line-height: 1.6;
+            min-height: 100vh;
+            padding: 20px;
+        }
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(0, 0, 0, 0.3);
+            border-radius: 10px;
+            padding: 30px;
+            box-shadow: 0 0 20px rgba(0, 255, 157, 0.3);
+            border: 1px solid rgba(0, 255, 157, 0.2);
+        }
+        h1 {
+            text-align: center;
+            margin-bottom: 30px;
+            font-size: 2.5rem;
+            text-shadow: 0 0 10px rgba(0, 255, 157, 0.5);
+            letter-spacing: 2px;
+        }
+        .description {
+            text-align: center;
+            margin-bottom: 30px;
+            color: #a0ffcc;
+            max-width: 600px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .feature {
+            background: rgba(0, 0, 0, 0.2);
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 3px solid #00ff9d;
+            transition: transform 0.3s ease;
+        }
+        .feature:hover {
+            transform: translateY(-5px);
+        }
+        .feature h3 {
+            margin-bottom: 10px;
+            color: #00ff9d;
+        }
+        .tool-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin-bottom: 30px;
+        }
+        .tool-card {
+            background: rgba(0, 0, 0, 0.2);
+            border: 1px solid rgba(0, 255, 157, 0.2);
+            border-radius: 8px;
+            padding: 20px;
+        }
+        .tool-card h3 {
+            color: #00ff9d;
+            margin-bottom: 15px;
+        }
+        .tool-card p {
+            margin-bottom: 15px;
+            color: #a0ffcc;
+        }
+        .params {
+            background: rgba(0, 0, 0, 0.3);
+            padding: 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+        }
+        .param {
+            margin-bottom: 10px;
+        }
+        .param label {
+            display: block;
+            margin-bottom: 5px;
+            font-weight: bold;
+        }
+        .param input {
+            width: 100%;
+            padding: 8px;
+            background: rgba(0, 0, 0, 0.5);
+            border: 1px solid rgba(0, 255, 157, 0.3);
+            border-radius: 4px;
+            color: #00ff9d;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .btn {
+            display: inline-block;
+            background: linear-gradient(45deg, #00ff9d, #00cc7a);
+            color: #000;
+            padding: 12px 30px;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+            transition: all 0.3s ease;
+            border: none;
+            cursor: pointer;
+            font-family: 'Courier New', Courier, monospace;
+        }
+        .btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 15px rgba(0, 255, 157, 0.5);
+        }
+        .btn:active {
+            transform: scale(0.98);
+        }
+        .cta-section {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            background: rgba(0, 0, 0, 0.4);
+            border-radius: 10px;
+            border: 1px solid rgba(0, 255, 157, 0.3);
+        }
+        .pricing {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            margin-bottom: 20px;
+            flex-wrap: wrap;
+        }
+        .price-card {
+            background: rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(0, 255, 157, 0.2);
+            border-radius: 8px;
+            padding: 20px;
+            min-width: 150px;
+            text-align: center;
+        }
+        .price-card h3 {
+            color: #00ff9d;
+            margin-bottom: 10px;
+        }
+        .price-card .price {
+            font-size: 2rem;
+            margin: 10px 0;
+            color: #00ff9d;
+        }
+        .price-card .features {
+            text-align: left;
+            margin-top: 15px;
+            font-size: 0.9rem;
+        }
+        .price-card .features li {
+            margin-bottom: 5px;
+            padding-left: 20px;
+            position: relative;
+        }
+        .price-card .features li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #00ff9d;
+        }
+        .footer {
+            text-align: center;
+            margin-top: 30px;
+            color: #666;
+            font-size: 0.9rem;
+            border-top: 1px solid rgba(0, 255, 157, 0.1);
+            padding-top: 20px;
+        }
+        @media (max-width: 600px) {
+            h1 {
+                font-size: 2rem;
+            }
+            .container {
+                padding: 15px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Lorem Ipsum Generator</h1>
+        <p class="description">Generate customizable lorem ipsum placeholder text for your design and development needs. Free tier available with optional Pro upgrade.</p>
+
+        <div class="features">
+            <div class="feature">
+                <h3>Customizable</h3>
+                <p>Adjust paragraphs, sentences per paragraph, and words per sentence to get exactly the text you need.</p>
+            </div>
+            <div class="feature">
+                <h3>Rate Limited</h3>
+                <p>Free tier includes 50 calls per month. Unlock unlimited with Pro subscription.</p>
+            </div>
+            <div class="feature">
+                <h3>MCP Server</h3>
+                <p>Works as a Model Context Protocol server for seamless integration with AI tools.</p>
+            </div>
+        </div>
+
+        <h2>Try the Tool</h2>
+        <div class="tool-card">
+            <h3>generate_lorem_ipsum</h3>
+            <p>Generate lorem ipsum text with customizable parameters.</p>
+            <div class="params">
+                <div class="param">
+                    <label for="paragraphs">Paragraphs (1-10):</label>
+                    <input type="number" id="paragraphs" value="1" min="1" max="10">
+                </div>
+                <div class="param">
+                    <label for="sentences">Sentences per paragraph (1-20):</label>
+                    <input type="number" id="sentences" value="5" min="1" max="20">
+                </div>
+                <div class="param">
+                    <label for="words">Words per sentence (1-30):</label>
+                    <input type="number" id="words" value="10" min="1" max="30">
+                </div>
+            </div>
+            <button class="btn" id="generateBtn">Generate Lorem Ipsum</button>
+        </div>
+
+        <div class="cta-section">
+            <h2>Ready to get started?</h2>
+            <p>Install the MCP server via Smithery or GitHub and start generating lorem ipsum text today.</p>
+            <a href="https://smithery.ai/server/@rumblingb/loremipsum" class="btn">View on Smithery</a>
+            <a href="https://github.com/Rumblingb/loremipsum" class="btn">View on GitHub</a>
+        </div>
+
+        <div class="pricing">
+            <div class="price-card">
+                <h3>Free</h3>
+                <div class="price">$0/mo</div>
+                <ul class="features">
+                    <li>50 calls per month</li>
+                    <li>Basic lorem ipsum generation</li>
+                    <li>Customizable parameters</li>
+                </ul>
+            </div>
+            <div class="price-card">
+                <h3>Pro</h3>
+                <div class="price">$5/mo</div>
+                <ul class="features">
+                    <li>Unlimited calls</li>
+                    <li>All features unlocked</li>
+                    <li>Priority support</li>
+                    <li>Use code: PROL_AGENTPAY_DEMO</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        document.getElementById('generateBtn').addEventListener('click', async () => {
+            const paragraphs = document.getElementById('paragraphs').value;
+            const sentences = document.getElementById('sentences').value;
+            const words = document.getElementById('words').value;
+
+            // Show loading state
+            const btn = document.getElementById('generateBtn');
+            const originalText = btn.innerText;
+            btn.innerText = 'Generating...';
+            btn.disabled = true;
+
+            try {
+                // In a real implementation, this would call the MCP server
+                // For demo, we'll generate client-side using the same logic as the server
+                const LOREM_IPSUM_WORDS = [
+                    "lorem", "ipsum", "dolor", "sit", "amet", "consectetur", "adipiscing", "elit",
+                    "sed", "do", "eiusmod", "tempor", "incididunt", "ut", "labore", "et", "dolore",
+                    "magna", "aliqua", "ut", "enim", "ad", "minim", "veniam", "quis", "nostrud",
+                    "exercitation", "ullamco", "laboris", "nisi", "ut", "aliquip", "ex", "ea",
+                    "commodo", "consequat", "duis", "aute", "irure", "dolor", "in", "reprehenderit",
+                    "in", "voluptate", "velit", "esse", "cillum", "dolore", "eu", "fugiat", "nulla",
+                    "pariatur", "excepteur", "sint", "occaecat", "cupidatat", "non", "proident",
+                    "sunt", "in", "culpa", "qui", "officia", "deserunt", "mollit", "anim", "id",
+                    "est", "laborum"
+                ];
+
+                const generateLoremIpsum = (paragraphs, sentencesPerParagraph, wordsPerSentence) => {
+                    const paragraphsList = [];
+                    for (let p = 0; p < paragraphs; p++) {
+                        const sentences = [];
+                        for (let s = 0; s < sentencesPerParagraph; s++) {
+                            const words = [];
+                            for (let w = 0; w < wordsPerSentence; w++) {
+                                let word = LOREM_IPSUM_WORDS[Math.floor(Math.random() * LOREM_IPSUM_WORDS.length)];
+                                // Capitalize first word of sentence
+                                if (words.length === 0) {
+                                    word = word.charAt(0).toUpperCase() + word.slice(1);
+                                }
+                                words.push(word);
+                            }
+                            const sentence = words.join(' ') + '.';
+                            sentences.push(sentence);
+                        }
+                        const paragraph = sentences.join(' ');
+                        paragraphsList.push(paragraph);
+                    }
+                    return paragraphsList.join('\n\n');
+                };
+
+                const result = generateLoremIpsum(parseInt(paragraphs), parseInt(sentences), parseInt(words));
+                
+                // Show result in a modal or replace button with result
+                btn.innerText = 'Generated!';
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                }, 2000);
+
+                // For demo, just alert the result (in real implementation, we'd show it nicely)
+                alert('Generated Lorem Ipsum:\n\n' + result);
+            } catch (error) {
+                console.error('Error:', error);
+                btn.innerText = 'Error!';
+                setTimeout(() => {
+                    btn.innerText = originalText;
+                    btn.disabled = false;
+                }, 2000);
+                alert('An error occurred while generating text.');
+            }
+        });
+    </script>
+</body>
+</html>

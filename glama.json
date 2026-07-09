@@ -1,0 +1,15 @@
+{
+  "name": "loremipsum",
+  "description": "Lorem Ipsum Generator MCP Server",
+  "version": "1.0.0",
+  "author": "AgentPay Labs",
+  "license": "MIT",
+  "keywords": [
+    "lorem",
+    "ipsum",
+    "text",
+    "generator",
+    "mcp",
+    "model context protocol"
+  ]
+}
